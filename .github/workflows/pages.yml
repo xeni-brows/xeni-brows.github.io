@@ -1,5 +1,5 @@
 name: Publish Xeni_brows to GitHub Pages
-# User Pages site: https://imxenia.github.io/ (owner: imxenia)
+# Organization Pages site: https://xeni-brows.github.io/ (owner: xeni-brows)
 
 on:
   push:
